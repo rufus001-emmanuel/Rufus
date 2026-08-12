@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechZone - Phone Store</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background: #222;
+      color: white;
+      padding: 20px 10%;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    header h1 {
+      color: #00aaff;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+
+    .hero {
+      background: #f4f4f4;
+      text-align: center;
+      padding: 80px 10%;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      background: #00aaff;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #0088cc;
+    }
+
+    .products {
+      padding: 60px 10%;
+    }
+
+    .products h2 {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .product {
+      border: 1px solid #ddd;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .product h3 {
+      margin: 15px 0 10px;
+    }
+
+    .price {
+      color: #00aaff;
+      font-size: 1.3rem;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 30px 10%;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>TechZone</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#products">Phones</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Latest Phones at Best Prices</h2>
+    <p>Shop the newest iPhones, Samsung, and more. Free delivery in Abuja.</p>
+    <button class="btn">Shop Now</button>
+  </section>
+
+  <section class="products" id="products">
+    <h2>Featured Phones</h2>
+    <div class="product-grid">
+      <div class="product">
+        <h3>iPhone 15 Pro</h3>
+        <p>256GB, Titanium</p>
+        <p class="price">₦1,200,000</p>
+        <button class="btn" style="margin-top:10px;">Buy Now</button>
+      </div>
+      <div class="product">
+        <h3>Samsung S24 Ultra</h3>
+        <p>512GB, 200MP Camera</p>
+        <p class="price">₦1,500,000</p>
+        <button class="btn" style="margin-top:10px;">Buy Now</button>
+      </div>
+      <div class="product">
+        <h3>Google Pixel 8</h3>
+        <p>128GB, AI Features</p>
+        <p class="price">₦850,000</p>
+        <button class="btn" style="margin-top:10px;">Buy Now</button>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>&copy; 2026 TechZone Phone Store | Built by Rufus Emmanuel Gbenga | Abuja, Nigeria</p>
+  </footer>
+
+</body>
+
+</html>
